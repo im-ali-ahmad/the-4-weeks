@@ -1,4 +1,3 @@
-
 extends Control
 
 var SCENE: String = "res://Levels/Week-1/1.tscn"
